@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Architecture | GaitCare AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="logo">GaitCare AI</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="architecture.html" class="active">Architecture</a></li>
+    <li><a href="disease.html">Disease</a></li>
+    <li><a href="solution.html">Solution</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<!-- ===== PAGE HEADER ===== -->
+<section class="hero" style="height: 60vh;">
+  <div class="hero-content">
+    <h1>System Architecture</h1>
+    <p class="tagline">
+      Hardware and data flow design for gait-based Parkinson’s screening
+    </p>
+  </div>
+</section>
+
+<!-- ===== OVERVIEW ===== -->
+<section class="section">
+  <h2>Architecture Overview</h2>
+  <div class="cards">
+    <div class="card">
+      The system integrates wearable sensors, embedded processing,
+      and a web-based clinical dashboard to enable early Parkinson’s screening.
+    </div>
+    <div class="card">
+      Gait data is captured during normal walking and transmitted
+      wirelessly for analysis and visualization.
+    </div>
+  </div>
+</section>
+
+<!-- ===== HARDWARE COMPONENTS ===== -->
+<section class="section light">
+  <h2>Hardware Components</h2>
+  <div class="cards">
+    <div class="card">
+      <b>ADXL345 Accelerometer</b><br>
+      Captures motion and acceleration data related to walking patterns.
+    </div>
+    <div class="card">
+      <b>Arduino / ESP32</b><br>
+      Processes sensor data and controls data transmission.
+    </div>
+    <div class="card">
+      <b>Power Supply</b><br>
+      Battery-powered design for wearable usage.
+    </div>
+    <div class="card">
+      <b>Wireless Module</b><br>
+      Enables Bluetooth or Wi-Fi communication with the web platform.
+    </div>
+  </div>
+</section>
+
+<!-- ===== DATA FLOW ===== -->
+<section class="section">
+  <h2>Data Flow Description</h2>
+  <div class="cards">
+    <div class="card">
+      <b>Step 1:</b><br>
+      Wearable sensor records acceleration data during walking.
+    </div>
+    <div class="card">
+      <b>Step 2:</b><br>
+      Microcontroller preprocesses raw sensor signals.
+    </div>
+    <div class="card">
+      <b>Step 3:</b><br>
+      Data is transmitted wirelessly to the web application.
+    </div>
+    <div class="card">
+      <b>Step 4:</b><br>
+      Web dashboard visualizes gait parameters and risk indicators.
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY THIS ARCHITECTURE ===== -->
+<section class="section light">
+  <h2>Why This Architecture?</h2>
+  <div class="cards">
+    <div class="card">
+      Low-cost and scalable design suitable for real-world deployment.
+    </div>
+    <div class="card">
+      Non-invasive and comfortable for patients.
+    </div>
+    <div class="card">
+      Enables remote monitoring and early screening.
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>
+    System Architecture | Engineering Design <br>
+    GaitCare AI – Parkinson’s Disease Screening Prototype
+  </p>
+</footer>
+
+</body>
+</html>

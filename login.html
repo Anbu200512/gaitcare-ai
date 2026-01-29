@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | GaitCare AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR (SAME AS OTHER PAGES) ===== -->
+<nav class="navbar">
+  <div class="logo">GaitCare AI</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="architecture.html">Architecture</a></li>
+    <li><a href="disease.html">Disease</a></li>
+    <li><a href="solution.html">Solution</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="login.html" class="active">Login</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO (SAME BACKGROUND AS HOME) ===== -->
+<section class="hero" style="height: 60vh;">
+  <div class="hero-content">
+    <h1>Medical Login</h1>
+    <p class="tagline">
+      Secure access for authorized medical professionals
+    </p>
+  </div>
+</section>
+
+<!-- ===== LOGIN FORM (USING CARD STYLE) ===== -->
+<section class="section">
+  <h2>Authorized Access</h2>
+
+  <div class="cards">
+    <div class="card" style="max-width:400px; margin:auto;">
+      <p style="text-align:center; margin-bottom:20px;">
+        This system is restricted to clinicians and researchers only.
+      </p>
+
+      <input type="text" placeholder="Medical ID / Username"
+             style="width:100%; padding:12px; margin-bottom:15px;">
+
+      <input type="password" placeholder="Password"
+             style="width:100%; padding:12px; margin-bottom:20px;">
+
+      <a href="dashboard.html" class="btn primary" style="width:100%; text-align:center;">
+        Login
+      </a>
+
+      <p style="text-align:center; font-size:12px; margin-top:15px; color:#64748b;">
+        Prototype login – authentication not implemented
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>
+    Secure Medical Access – Prototype Only<br>
+    GaitCare AI | Early Parkinson’s Detection
+  </p>
+</footer>
+
+</body>
+</html>
